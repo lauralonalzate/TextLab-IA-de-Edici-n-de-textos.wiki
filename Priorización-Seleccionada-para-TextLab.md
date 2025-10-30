@@ -1,4 +1,5 @@
 **Priorización del Backlog: MoSCoW**
+
 Utilizaremos el método MoSCoW para priorizar nuestro Product Backlog. Para nuestro corrector de textos y como equipo académico con alcance definido, necesitamos un método que nos permita identificar rápidamente qué es esencial y qué es opcional.
 
 **Razones específicas:**
