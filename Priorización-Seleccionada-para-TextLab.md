@@ -1,4 +1,4 @@
-**Priorización del Backlog: MoSCoW**
+## 4. Priorización del Backlog: MoSCoW
 
 Utilizaremos el método MoSCoW para priorizar nuestro Product Backlog. Para nuestro corrector de textos y como equipo académico con alcance definido, necesitamos un método que nos permita identificar rápidamente qué es esencial y qué es opcional.
 
@@ -11,7 +11,7 @@ Simplicidad: No requiere cálculos complejos ni métricas que no tenemos (como e
 Adaptado a equipos pequeños: RICE está diseñado para productos con miles de usuarios y métricas. Nosotros necesitamos algo más pragmático.
 Complementariedad: Podemos usar Stack Ranking (1, 2, 3) dentro de cada categoría MoSCoW para definir el orden de ejecución específico.
 
-**Reflexiones sobre la selección:**
+## Reflexiones sobre la selección:
 
 La selección de métodos de estimación y priorización no es arbitraria, sino que debe adaptarse al contexto específico del equipo y proyecto.
 
@@ -21,7 +21,7 @@ T-Shirt Sizes para HU: Simplicidad y velocidad para un equipo principiante
 Horas Ideales para Sub-Tareas: Precisión en el tracking diario
 MoSCoW para Priorización: Claridad en el alcance y gestión del MVP
 
-**Aprendizajes Esperados:**
+## Aprendizajes Esperados:
 
 Estimación: Aprenderemos que nuestras primeras estimaciones probablemente estarán equivocadas, y eso está bien. La estimación mejora con la experiencia.
 Priorización: Entenderemos el valor de decir "no" a funcionalidades que, aunque deseables, no son críticas.
