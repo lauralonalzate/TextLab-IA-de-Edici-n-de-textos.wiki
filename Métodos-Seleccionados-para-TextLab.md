@@ -1,4 +1,4 @@
-**3.1. Estimación de Historias de Usuario: T-Shirt Sizes**
+## 3.1. Estimación de Historias de Usuario: T-Shirt Sizes
 
 Utilizaremos T-Shirt Sizes (Tallas de Camiseta) para estimar nuestras Historias de Usuario. Como equipo de 3 personas sin experiencia previa en metodologías ágiles, necesitamos un método que nos permita empezar rápidamente sin una curva de aprendizaje pronunciada.
 
@@ -14,7 +14,7 @@ M (Medium): 3-5 días de trabajo del equipo (ej: funcionalidad completa pero dir
 L (Large): 1-2 semanas de trabajo del equipo (ej: integración compleja)
 XL (Extra Large): Debe dividirse en HU más pequeñas
 
-**3.2. Estimación de Sub-Tareas: Horas Ideales (2-6 horas)**
+## 3.2. Estimación de Sub-Tareas: Horas Ideales (2-6 horas)
 
 Utilizaremos Horas Ideales para estimar las sub-tareas técnicas, con un rango de 2-6 horas por sub-tarea. Las sub-tareas representan el trabajo técnico específico (código, diseño, testing) y requieren un nivel de detalle que las tallas no proporcionan.
 
