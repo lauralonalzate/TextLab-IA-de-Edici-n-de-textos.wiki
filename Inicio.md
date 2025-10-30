@@ -1,0 +1,5 @@
+## Introducción
+
+Bienvenido a la documentación de estimación y priorización ágil de nuestro proyecto de Corrector de Textos Web. Este documento resume nuestra investigación sobre metodologías ágiles y explica las decisiones que tomamos como equipo para planificar y ejecutar el desarrollo de manera efectiva. Somos un equipo de tres personas sin experiencia previa en metodologías ágiles, por lo que seleccionamos técnicas que fueran simples de implementar pero lo suficientemente robustas para garantizar entregas de calidad. La estimación y priorización adecuadas nos permiten planificar sprints realistas, identificar qué funcionalidades son críticas para nuestro MVP (Producto Mínimo Viable), y tener claridad sobre qué podemos sacrificar si nos quedamos sin tiempo.
+
+Después de investigar múltiples técnicas de estimación (Story Points, T-Shirt Sizes, Horas Ideales) y métodos de priorización (MoSCoW, RICE, Stack Ranking), decidimos adoptar **T-Shirt Sizes** para estimar Historias de Usuario, **Horas Ideales** (2-6 horas) para sub-tareas.
