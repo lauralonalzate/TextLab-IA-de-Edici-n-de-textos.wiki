@@ -1,0 +1,122 @@
+**Como entregable para el sistema de Estimación y Priorización del proyecto Textlab, presentamos a continuación:**
+
+**Introducción**
+El presente documento tiene como objetivo documentar la investigación realizada sobre métodos de estimación y priorización ágil para nuestro proyecto de desarrollo web: un Corrector de Textos. La estimación y priorización adecuadas son fundamentales en el desarrollo ágil, ya que permiten al equipo planificar sprints de manera realista, gestionar expectativas y entregar valor de forma incremental.
+Al ser un equipo pequeño y sin experiencia previa en metodologías ágiles, hemos seleccionado métodos que se adapten a nuestra curva de aprendizaje mientras mantienen las mejores prácticas de la industria.
+
+
+**1. Investigación sobre Técnicas de Estimación Ágil:**
+
+**1.1. T-Shirt Sizes (Tallas de Camiseta)**
+Descripción:
+Método simplificado que clasifica las Historias de Usuario en tallas: XS, S, M, L, XL, basándose en la complejidad y esfuerzo percibido.
+Mapeo típico:
+
+XS (Extra Small): 1-2 días de trabajo
+S (Small): 2-3 días de trabajo
+M (Medium): 3-5 días de trabajo
+L (Large): 1-2 semanas de trabajo
+XL (Extra Large): Debe dividirse en HU más pequeñas
+
+**Ventajas:**
+
+Extremadamente simple e intuitivo
+Rápido de implementar (estimaciones en minutos)
+No requiere experiencia previa
+Perfecto para equipos pequeños y principiantes
+Reduce la parálisis por análisis
+
+**Desventajas:**
+
+Menos preciso que Story Points
+Categorías más amplias pueden generar ambigüedad
+Difícil comparar velocidad entre sprints
+
+Casos de uso:
+Perfecto para equipos nuevos, proyectos académicos, startups en fase inicial o cuando se necesita velocidad en la planificación.
+
+**1.2.  Horas Ideales para Sub-Tareas**
+Descripción:
+Las sub-tareas (tareas técnicas que componen una Historia de Usuario) se estiman en horas ideales de trabajo, es decir, horas de trabajo concentrado sin interrupciones.
+Mejores prácticas:
+
+Rango recomendado: 2-8 horas por sub-tarea
+Si una sub-tarea supera 8 horas, debe dividirse
+Las estimaciones se hacen por el desarrollador que ejecutará la tarea
+Se revisan diariamente en el Daily Stand-up
+
+**Ventajas:**
+
+Concreto y fácil de entender
+Permite tracking diario preciso
+Facilita la identificación de bloqueos
+Compatible con herramientas como Azure DevOps
+
+**Desventajas:**
+
+Puede crear presión si se interpreta como compromiso estricto
+No considera interrupciones o reuniones
+Requiere desglose detallado previo
+
+Casos de uso:
+Estándar de la industria para la gestión diaria del trabajo técnico dentro de un sprint.
+
+**2. Métodos de Priorización Investigados**
+**2.1. MoSCoW**
+Descripción:
+Método de priorización que categoriza requisitos en cuatro grupos:
+
+M - Must Have (Debe tener): Crítico para el éxito del proyecto. Sin esto, el producto no funciona.
+S - Should Have (Debería tener): Importante pero no crítico. Se puede entregar en una fase posterior si es necesario.
+C - Could Have (Podría tener): Deseable pero no necesario. Se implementa si hay tiempo.
+W - Won't Have (No tendrá): Fuera del alcance actual. Se pospone para futuras versiones.
+
+**Ventajas:**
+
+Extremadamente simple de entender y aplicar
+Facilita conversaciones con stakeholders
+Categorías claras y sin ambigüedad
+Perfecto para equipos pequeños
+Ayuda a gestionar el alcance (scope creep)
+
+**Desventajas:**
+
+No da orden específico dentro de cada categoría
+Puede haber debate sobre qué es "Must" vs "Should"
+Menos cuantitativo que otros métodos
+
+**Casos de uso:**
+Proyectos con alcance claro, equipos pequeños, desarrollo de MVPs (Producto Mínimo Viable), proyectos académicos.
+
+**2.2. RICE (Reach, Impact, Confidence, Effort)**
+Descripción:
+Método cuantitativo que calcula un score de prioridad mediante la fórmula:
+RICE Score = (Reach × Impact × Confidence) / Effort
+
+Reach (Alcance): ¿Cuántos usuarios afectará? (número estimado)
+Impact (Impacto): ¿Qué tan grande será el impacto? (escala: 3=masivo, 2=alto, 1=medio, 0.5=bajo, 0.25=mínimo)
+Confidence (Confianza): ¿Qué tan seguros estamos? (100%=alto, 80%=medio, 50%=bajo)
+Effort (Esfuerzo): ¿Cuánto trabajo requiere? (en "person-months" o story points)
+
+**Ejemplo:**
+
+Feature A: (1000 usuarios × 3 impacto × 100% confianza) / 5 esfuerzo = 600
+Feature B: (500 usuarios × 2 impacto × 80% confianza) / 2 esfuerzo = 400
+Prioridad: Feature A > Feature B
+
+**Ventajas:**
+
+Basado en datos cuantitativos
+Reduce sesgos personales
+Considera el ROI (retorno de inversión)
+Excelente para products managers
+
+**Desventajas:**
+
+Requiere datos que equipos nuevos no tienen
+Más complejo de calcular
+Puede dar falsa sensación de precisión
+Requiere experiencia para estimar correctamente
+
+**Casos de uso:**
+Productos con muchos usuarios, equipos con acceso a métricas, decisiones basadas en datos, priorización de roadmaps a largo plazo.
