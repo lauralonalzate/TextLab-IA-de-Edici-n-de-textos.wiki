@@ -7,4 +7,4 @@ Las relaciones de inclusión (líneas punteadas) indican dependencias entre
 casos de uso, como que "Aplicar Corrección" requiere primero "Ver Sugerencias".
 
 
-<img width="3440" height="930" alt="Diagrama_de_Casos_de_Uso_Text_Lab" src="https://github.com/user-attachments/assets/74b1276f-e57d-4476-b2b5-274633b2b77b" />> 
+<img width="3440" height="930" alt="Diagrama_de_Casos_de_Uso_Text_Lab" src="https://github.com/user-attachments/assets/74b1276f-e57d-4476-b2b5-274633b2b77b" />
